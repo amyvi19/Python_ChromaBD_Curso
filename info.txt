@@ -1,0 +1,58 @@
+Caso 1 : Docente no puede registrar nota y firma de acta debido a que las casillas salen bloqueadas(se asunta imagen)
+
+
+
+
+
+
+Solución:
+Este error se debe a que no se ha registrado los campos en amarillo (en la imagen) por eso la docente no puede registrar las notas, esto es registrado en el sistema por su secretaria academica.
+
+
+Modo de atención: Estimada secretaria, por favor validar si en los campos en amarillo se encuentra registrado el profesor o comunciarse directamente con sus encargados de maestrias
+
+SECRETARIA ACADÉMICA EPG
+Paola Rodríguez Estrada
+LPRODRIG@ulima.edu.pe
+ 
+
+
+ 
+
+
+MAESTRÍA EN DERECHO EMPRESARIAL
+xrojas@ulima.edu.pe
+
+
+MAESTRÍA EN DIRECCIÓN DE OPERACIONES Y PROYECTOS
+lrochaf@ulima.edu.pe
+
+
+MAESTRÍA EN TRIBUTACIÓN Y POLÍTICA FISCAL
+lrochaf@ulima.edu.pe
+
+
+MAESTRIA EN ADM. Y DIRECCIÓN DE NEGOCIOS
+lguevara@ulima.edu.pe
+
+
+MAESTRÍA EN GESTIÓN DE LAS CIUDADES
+mchavezq@ulima.edu.pe
+
+
+
+
+si ninguna de las dos funciones se da, escalar a johan para que lo valide: proporcionar, el usuario del docente, el id del curso y la convocatoria ejemplo:
+
+
+
+Caso 2: Docente indica ya he registrado las notas pero el botón firmar le sale bloqueado
+Solución: este error indica que el docente no ha colocado las notas completamente o dejo una casilla de nota vacía, indicar al docente que las rellene con cero para asi el sistema valide la nota, finalmente debe tener sus notas 20/20 completado y no 15/de20 por poner de ejemplo.
+Caso 3: Docente indica que le sale el siguiente mensaje:
+
+
+
+derivar con producción indicando que le falta el siguiente permiso:
+
+ 
+
